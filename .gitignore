@@ -1,6 +1,8 @@
 .venv/
 build/
+build-release/
 dist/
 __pycache__/
 *.pyc
 wxWidgets-3.3.1/
+Makefile
