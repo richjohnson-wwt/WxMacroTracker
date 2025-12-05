@@ -1,0 +1,7 @@
+[requires]
+sqlite3/3.45.0
+catch2/3.5.3
+
+[generators]
+CMakeDeps
+CMakeToolchain
